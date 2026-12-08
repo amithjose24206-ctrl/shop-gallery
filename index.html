@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virtual Shopping Gallery — 3D Store</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Centered Aim Reticle -->
+    <div id="crosshair" aria-hidden="true"></div>
+
+    <!-- Pointer-Lock Instructions Overlay -->
+    <div id="instructions-overlay">
+      <div class="instructions-card">
+        <h1>Virtual Shopping Gallery</h1>
+        <p>
+          Click anywhere to walk • WASD / Arrow Keys to move • Mouse to look •
+          Click a product to inspect • C to unlock for Cart • ESC to release cursor
+        </p>
+        <button id="start-browsing-btn" type="button">Start Browsing</button>
+      </div>
+    </div>
+
+    <!-- Product Info Modal -->
+    <div id="info-panel" role="dialog" aria-modal="true" aria-labelledby="info-panel-title" style="display: none;"></div>
+
+    <!-- Persistent Shopping Cart HUD -->
+    <aside id="cart-hud" aria-label="Shopping Cart"></aside>
+
+    <!-- Toast Notification -->
+    <div id="cart-toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
